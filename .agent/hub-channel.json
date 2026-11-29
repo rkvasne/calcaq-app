@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "auto",
-  "expectedSha": "62b7efd26d07e17f1cea10441329c31e1d8cdd39",
+  "expectedSha": "3e96a8ed18cc9a35908604c77d87d4b64bac003b",
   "notes": "Use canary somente para testar o Hub vivo; nao ha checkout automatico.",
   "lastAutoRepin": {
     "from": "f49bc5e145ac1d43ea02d76e3809365563d715f1",
@@ -9,5 +9,19 @@
     "at": "2026-09-07T16:01:35.769Z",
     "impact": "low",
     "checks": ["clean_tree", "ancestor_compatible", "impact_below_threshold"]
+  },
+  "lastManualRepin": {
+    "from": "62b7efd26d07e17f1cea10441329c31e1d8cdd39",
+    "to": "3e96a8ed18cc9a35908604c77d87d4b64bac003b",
+    "at": "2026-11-28T20:07:11.523Z",
+    "impact": "blocking",
+    "approvedBy": "usuário, após revisar o diff de impacto (único motivo: piso de Node 20 -> 22, decisão 46)",
+    "reasons": [
+      {
+        "code": "tooling_floor_raised",
+        "detail": "piso runtimes.0.baselineMajor: 20 -> 22"
+      }
+    ],
+    "checks": ["clean_tree", "ancestor_compatible", "impact_reviewed_by_human"]
   }
 }
